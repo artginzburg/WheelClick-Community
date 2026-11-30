@@ -17261,6 +17261,101 @@
         }
       }
     },
+    "In System Settings › Privacy & Security, switch WheelClick off and on again in its list, then quit and reopen WheelClick.": {
+      "comment": "Alert text, second paragraph: how to fix WheelClick not receiving clicks on macOS before 27.3",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schalte WheelClick in Systemeinstellungen › Datenschutz & Sicherheit in seiner Liste aus und wieder ein, beende WheelClick und öffne es erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En Ajustes del Sistema › Privacidad y seguridad, desactiva y vuelve a activar WheelClick en su lista y luego cierra y vuelve a abrir WheelClick."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En Configuración del Sistema › Privacidad y seguridad, desactiva y vuelve a activar WheelClick en su lista y luego cierra y vuelve a abrir WheelClick."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dans Réglages Système › Confidentialité et sécurité, désactivez puis réactivez WheelClick dans sa liste, puis quittez et rouvrez WheelClick."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Impostazioni di Sistema › Privacy e sicurezza, disattiva e riattiva WheelClick nel suo elenco, poi chiudi e riapri WheelClick."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "「システム設定」›「プライバシーとセキュリティ」のリストでWheelClickを一度オフにしてからオンに戻し、WheelClickを終了してから開き直してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템 설정 › 개인정보 보호 및 보안의 목록에서 WheelClick을 껐다가 다시 켠 다음, WheelClick을 종료했다가 다시 여세요."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W Ustawieniach systemowych › Prywatność i ochrona wyłącz i ponownie włącz WheelClick na jego liście, a potem zamknij i ponownie otwórz WheelClick."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em Ajustes do Sistema › Privacidade e Segurança, desative e reative o WheelClick na lista dele e depois encerre e abra o WheelClick de novo."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В Системных настройках › Конфиденциальность и безопасность выключите и снова включите WheelClick в его списке, затем закройте и снова откройте WheelClick."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistem Ayarları › Gizlilik ve Güvenlik’te WheelClick’i listesinde kapatıp yeniden açın, sonra WheelClick’ten çıkıp yeniden açın."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "У Системних параметрах › Приватність і безпека вимкніть і знову ввімкніть WheelClick у його списку, потім закрийте й знову відкрийте WheelClick."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trong Cài đặt hệ thống › Quyền riêng tư & Bảo mật, hãy tắt rồi bật lại WheelClick trong danh sách của nó, rồi thoát và mở lại WheelClick."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "请在“系统设置”›“隐私与安全性”的列表中将 WheelClick 关闭后再打开，然后退出并重新打开 WheelClick。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "請在「系統設定」›「隱私權與安全性」的列表中將 WheelClick 關閉後再開啟，然後結束並重新打開 WheelClick。"
+          }
+        }
+      }
+    },
     "In this version, hold %@ for a middle click on the mouse, during the trial and with the full version. Every trackpad gesture works exactly as before.": {
       "comment": "Alert text in the App Store version, second paragraph of the Magic Mouse notice, during the free trial. The argument is a feature name, e.g. 'fn+Click'",
       "localizations": {
@@ -24072,6 +24167,101 @@
         }
       }
     },
+    "On this version of macOS that happens when access was given with Choose Apps. In System Settings › Privacy & Security, give WheelClick access with Bypass System Protections instead, then quit and reopen WheelClick.": {
+      "comment": "Alert text, second paragraph, macOS 27.3 and later: how to fix WheelClick not receiving clicks. 'Choose Apps' and 'Bypass System Protections' are the macOS option names, use the exact names macOS shows in your language",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In dieser macOS-Version passiert das, wenn der Zugriff mit „Choose Apps“ erteilt wurde. Erteile WheelClick in Systemeinstellungen › Datenschutz & Sicherheit stattdessen Zugriff mit „Bypass System Protections“, beende WheelClick und öffne es erneut."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En esta versión de macOS esto ocurre cuando el acceso se concedió con «Choose Apps». En Ajustes del Sistema › Privacidad y seguridad, concede el acceso a WheelClick con «Bypass System Protections» y luego cierra y vuelve a abrir WheelClick."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "En esta versión de macOS esto pasa cuando el acceso se otorgó con “Choose Apps”. En Configuración del Sistema › Privacidad y seguridad, otórgale el acceso a WheelClick con “Bypass System Protections” y luego cierra y vuelve a abrir WheelClick."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sur cette version de macOS, cela arrive quand l’accès a été accordé avec « Choose Apps ». Dans Réglages Système › Confidentialité et sécurité, accordez plutôt l’accès à WheelClick avec « Bypass System Protections », puis quittez et rouvrez WheelClick."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In questa versione di macOS succede quando l’accesso è stato concesso con “Choose Apps”. In Impostazioni di Sistema › Privacy e sicurezza, concedi invece l’accesso a WheelClick con “Bypass System Protections”, poi chiudi e riapri WheelClick."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "このバージョンのmacOSでは、「Choose Apps」でアクセスを許可するとこうなります。「システム設定」›「プライバシーとセキュリティ」で、代わりに「Bypass System Protections」でWheelClickにアクセスを許可し、WheelClickを終了してから開き直してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이 버전의 macOS에서는 ‘Choose Apps’로 접근을 허용하면 이렇게 됩니다. 시스템 설정 › 개인정보 보호 및 보안에서 대신 ‘Bypass System Protections’로 WheelClick에 접근을 허용한 다음, WheelClick을 종료했다가 다시 여세요."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "W tej wersji macOS dzieje się tak, gdy dostęp przyznano opcją „Choose Apps”. W Ustawieniach systemowych › Prywatność i ochrona przyznaj WheelClick dostęp opcją „Bypass System Protections”, a potem zamknij i ponownie otwórz WheelClick."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nesta versão do macOS isso acontece quando o acesso foi dado com “Choose Apps”. Em Ajustes do Sistema › Privacidade e Segurança, dê acesso ao WheelClick com “Bypass System Protections” e depois encerre e abra o WheelClick de novo."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "В этой версии macOS так бывает, если доступ выдан через «Choose Apps». В Системных настройках › Конфиденциальность и безопасность выдайте WheelClick доступ через «Bypass System Protections», затем закройте и снова откройте WheelClick."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS’in bu sürümünde bu, erişim “Choose Apps” ile verildiğinde olur. Sistem Ayarları › Gizlilik ve Güvenlik’te WheelClick’e bunun yerine “Bypass System Protections” ile erişim verin, sonra WheelClick’ten çıkıp yeniden açın."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "У цій версії macOS так буває, якщо доступ надано через «Choose Apps». У Системних параметрах › Приватність і безпека надайте WheelClick доступ через «Bypass System Protections», потім закрийте й знову відкрийте WheelClick."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trên phiên bản macOS này, điều đó xảy ra khi quyền truy cập được cấp bằng “Choose Apps”. Trong Cài đặt hệ thống › Quyền riêng tư & Bảo mật, hãy cấp quyền cho WheelClick bằng “Bypass System Protections”, rồi thoát và mở lại WheelClick."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在此版本的 macOS 中，用“Choose Apps”授予访问权限时就会这样。请在“系统设置”›“隐私与安全性”中改用“Bypass System Protections”授予 WheelClick 访问权限，然后退出并重新打开 WheelClick。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "在此版本的 macOS 中，用「Choose Apps」授予取用權限時就會這樣。請在「系統設定」›「隱私權與安全性」中改用「Bypass System Protections」授予 WheelClick 取用權限，然後結束並重新打開 WheelClick。"
+          }
+        }
+      }
+    },
     "On your Magic Mouse, click its surface with three fingers. On any mouse, %@ is a middle click.": {
       "comment": "Alert text after answering 'I need it for a mouse'; the argument is a feature name, e.g. fn+Click",
       "localizations": {
@@ -24548,6 +24738,7 @@
       }
     },
     "Open System Settings": {
+      "comment": "Alert button that opens System Settings › Privacy & Security",
       "localizations": {
         "de": {
           "stringUnit": {
@@ -38543,6 +38734,101 @@
         }
       }
     },
+    "WheelClick doesn’t receive your clicks": {
+      "comment": "Alert title: macOS says WheelClick has its permission, yet no clicks reach it, so no gesture works",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick empfängt deine Klicks nicht"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick no recibe tus clics"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick no recibe tus clics"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick ne reçoit pas vos clics"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick non riceve i tuoi clic"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClickがクリックを受け取れません"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick이 클릭을 받지 못합니다"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick nie odbiera Twoich kliknięć"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O WheelClick não recebe seus cliques"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick не получает ваши клики"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick tıklamalarınızı almıyor"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick не отримує ваші клацання"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick không nhận được các cú bấm của bạn"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick 收不到你的点按"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick 收不到你的點按"
+          }
+        }
+      }
+    },
     "WheelClick has to keep running for middle click to work.": {
       "comment": "Alert title after answering 'I thought it keeps working after Quit'",
       "localizations": {
@@ -43112,6 +43398,196 @@
           "stringUnit": {
             "state": "translated",
             "value": "macOS 在巧控滑鼠上用兩指點兩下打開指揮中心，而單次點一下是那個手勢的一部分：我們的點一下會在每次刻意的點兩下中誤觸兩次中鍵。\n\n•  滑鼠上的兩指點一下暫時不起作用\n•  WheelClick 的其他所有手勢繼續運作\n\n稍後再決定也沒問題：指揮中心的點兩下一關閉，兩指點一下就會自動恢復。"
+          }
+        }
+      }
+    },
+    "macOS says WheelClick has permission, but none of your clicks reach it, so no gesture can work.": {
+      "comment": "Alert text, first paragraph: the permission reads as granted, but WheelClick receives no clicks",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS meldet, dass WheelClick die Berechtigung hat, aber keiner deiner Klicks kommt an, daher kann keine Geste funktionieren."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS indica que WheelClick tiene permiso, pero ninguno de tus clics le llega, así que ningún gesto puede funcionar."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS indica que WheelClick tiene permiso, pero ninguno de tus clics le llega, así que ningún gesto puede funcionar."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS indique que WheelClick a l’autorisation, mais aucun de vos clics ne lui parvient : aucun geste ne peut fonctionner."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS dice che WheelClick ha il permesso, ma nessuno dei tuoi clic gli arriva, quindi nessun gesto può funzionare."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOSはWheelClickに許可があると示していますが、クリックが1つも届いていないため、どのジェスチャも動作できません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS는 WheelClick에 권한이 있다고 하지만 클릭이 하나도 전달되지 않아 어떤 제스처도 작동할 수 없습니다."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS podaje, że WheelClick ma uprawnienie, ale żadne Twoje kliknięcie do niego nie dociera, więc żaden gest nie może działać."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O macOS diz que o WheelClick tem permissão, mas nenhum dos seus cliques chega até ele, então nenhum gesto consegue funcionar."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS сообщает, что у WheelClick есть разрешение, но ни один ваш клик до него не доходит, поэтому ни один жест не работает."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS, WheelClick’in izni olduğunu söylüyor ama tıklamalarınızın hiçbiri ona ulaşmıyor, bu yüzden hiçbir hareket çalışamıyor."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS повідомляє, що WheelClick має дозвіл, але жодне ваше клацання до нього не доходить, тож жоден жест не працює."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS cho biết WheelClick đã có quyền, nhưng không cú bấm nào của bạn đến được nó, nên không cử chỉ nào hoạt động được."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 显示 WheelClick 已获得权限，但你的点按一次都没有传到它那里，所以任何手势都无法使用。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 顯示 WheelClick 已取得權限，但你的點按一次都沒有傳到它那裡，所以任何手勢都無法使用。"
+          }
+        }
+      }
+    },
+    "macOS then warns in red that it can’t protect your data from WheelClick: it says that of every app in this list. Choose Bypass System Protections there, since with Choose Apps WheelClick receives no clicks.": {
+      "comment": "Onboarding permission step, macOS 27.3 and later only: what the System Settings sheet will show and which option to pick. 'Bypass System Protections' and 'Choose Apps' are the macOS option names, use the exact names macOS shows in your language",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS warnt dann in Rot, dass es deine Daten nicht vor WheelClick schützen kann: Das sagt es über jede App in dieser Liste. Wähle dort „Bypass System Protections“, denn mit „Choose Apps“ empfängt WheelClick keine Klicks."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Después, macOS avisa en rojo de que no puede proteger tus datos frente a WheelClick: lo dice de todas las apps de esta lista. Elige ahí «Bypass System Protections», porque con «Choose Apps» WheelClick no recibe ningún clic."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Después, macOS avisa en rojo que no puede proteger tus datos de WheelClick: lo dice de todas las apps de esta lista. Elige ahí “Bypass System Protections”, porque con “Choose Apps” WheelClick no recibe ningún clic."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS affiche ensuite en rouge qu’il ne peut pas protéger vos données contre WheelClick : il le dit de toutes les apps de cette liste. Choisissez-y « Bypass System Protections », car avec « Choose Apps » WheelClick ne reçoit aucun clic."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS avvisa poi in rosso che non può proteggere i tuoi dati da WheelClick: lo dice di ogni app di questo elenco. Scegli lì “Bypass System Protections”, perché con “Choose Apps” WheelClick non riceve alcun clic."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "その後macOSは、WheelClickからデータを保護できないと赤で警告します。このリストのどのアプリにも表示されるものです。そこで「Bypass System Protections」を選んでください。「Choose Apps」ではWheelClickにクリックが届きません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "그러면 macOS가 WheelClick으로부터 데이터를 보호할 수 없다고 빨간색으로 경고합니다. 이 목록의 모든 앱에 표시되는 경고입니다. 거기서 ‘Bypass System Protections’를 선택하세요. ‘Choose Apps’로는 WheelClick이 클릭을 받지 못합니다."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS ostrzega wtedy na czerwono, że nie może chronić Twoich danych przed WheelClick: mówi tak o każdej aplikacji z tej listy. Wybierz tam „Bypass System Protections”, bo przy „Choose Apps” WheelClick nie odbiera żadnych kliknięć."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Em seguida, o macOS avisa em vermelho que não pode proteger seus dados do WheelClick: ele diz isso de todo app desta lista. Escolha ali “Bypass System Protections”, porque com “Choose Apps” o WheelClick não recebe nenhum clique."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Затем macOS красным предупредит, что не сможет защитить ваши данные от WheelClick: так она говорит о любом приложении из этого списка. Выберите там «Bypass System Protections»: с «Choose Apps» WheelClick не получает кликов."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS ardından verilerinizi WheelClick’ten koruyamayacağını kırmızıyla uyarır: bunu bu listedeki her uygulama için söyler. Orada “Bypass System Protections” seçeneğini seçin; “Choose Apps” ile WheelClick tıklama almaz."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Потім macOS червоним попередить, що не зможе захистити ваші дані від WheelClick: так вона каже про будь-яку програму з цього списку. Виберіть там «Bypass System Protections», бо з «Choose Apps» WheelClick не отримує клацань."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sau đó macOS cảnh báo bằng chữ đỏ rằng nó không thể bảo vệ dữ liệu của bạn khỏi WheelClick: nó nói vậy với mọi ứng dụng trong danh sách này. Hãy chọn “Bypass System Protections” ở đó, vì với “Choose Apps” WheelClick không nhận được cú bấm nào."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "随后 macOS 会以红字警告无法保护你的数据免受 WheelClick 访问：这个列表中的每个 App 都会显示这句话。请在那里选择“Bypass System Protections”，因为选择“Choose Apps”时 WheelClick 收不到任何点按。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "接著 macOS 會以紅字警告無法保護你的資料免受 WheelClick 取用：這個列表中的每個 App 都會顯示這句話。請在那裡選擇「Bypass System Protections」，因為選擇「Choose Apps」時 WheelClick 收不到任何點按。"
           }
         }
       }

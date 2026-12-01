@@ -39404,6 +39404,101 @@
         }
       }
     },
+    "WheelClick on Product Hunt ↗": {
+      "comment": "Menu item that opens WheelClick's Product Hunt launch page in the browser; 'WheelClick' and 'Product Hunt' are names and stay untranslated",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick auf Product Hunt ↗"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick en Product Hunt ↗"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick en Product Hunt ↗"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick sur Product Hunt ↗"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick su Product Hunt ↗"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Product HuntのWheelClick ↗"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Product Hunt의 WheelClick ↗"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick na Product Hunt ↗"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick no Product Hunt ↗"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick на Product Hunt ↗"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Product Hunt’ta WheelClick ↗"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick на Product Hunt ↗"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick trên Product Hunt ↗"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Product Hunt 上的 WheelClick ↗"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Product Hunt 上的 WheelClick ↗"
+          }
+        }
+      }
+    },
     "WheelClick turns three gestures into a middle click. Try one right here — close a tab, or open a link in a new one.": {
       "localizations": {
         "de": {

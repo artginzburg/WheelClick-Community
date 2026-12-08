@@ -31,16 +31,16 @@ Three-finger click and three-finger tap are **free forever**, with no account an
 
 ## How it compares
 
-Every Mac app that brings back the middle click, on the attributes people ask about first. Each cell was checked against that app's own materials on 31 August 2026 (MagicPrefs on 4 October, Jitouch on 9 October), and anything they don't state says so rather than guessing.
+Every Mac app that brings back the middle click, on the attributes people ask about first. Each cell was checked against that app's own materials on 10 November 2026, and anything they don't state says so rather than guessing.
 
 | | Price | Free to keep | macOS | Magic Mouse | Autoscroll | Per-app rules |
 |---|---|---|---|---|---|---|
 | **WheelClick** | $4.99 one-time, 14-day trial | Three-finger click and tap, forever | 12+ | Yes, in the direct build | Yes | Yes |
 | MiddleClick | Free, GPL-3.0 | The whole app | 10.13+ | Yes | No | Ignore list |
 | MiddleDrag | Free, MIT | The whole app | 15+ | No | Only where an app has its own | Not documented |
-| Middle | Paid, 7-day trial | No | 10.15+ | Yes | Not documented | Not documented |
+| Middle | Paid, 7-day trial | No | 14+ | Yes | Not documented | Not documented |
 | MiddleTouch | $4.99 on the App Store, no trial | No | 10.15+ | No | Not documented | Not documented |
-| Multitouch | $15.99, 30-day trial | No | 10.15+ | Yes | Not documented | Yes |
+| Multitouch | $19.99, 30-day trial | No | 14+ | Yes | Not documented | Yes |
 | BetterTouchTool | $15, or $25 lifetime, 45-day trial | No | Not documented | Yes | A basic action | Yes |
 | MagicPrefs | £26 for 2 years, or £62 lifetime, 7-day trial | No | 15+ | Not documented | Not documented | No |
 | Jitouch | Free, GPL-3.0; no release since January 2023 | The whole app | 10.13+ | Yes | Not documented | Yes |

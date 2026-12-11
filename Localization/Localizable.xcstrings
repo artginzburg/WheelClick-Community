@@ -6235,7 +6235,7 @@
       }
     },
     "Allow Device Control and Data Access": {
-      "comment": "Onboarding step title (macOS 27+) asking the user to grant the permission; 'Device Control and Data Access' is the System Settings list name, as macOS shows it in your language",
+      "comment": "Onboarding step title (macOS 27.0–27.2) asking the user to grant the permission; 'Device Control and Data Access' is the System Settings list name, as macOS shows it in your language",
       "localizations": {
         "de": {
           "stringUnit": {
@@ -6325,6 +6325,101 @@
           "stringUnit": {
             "state": "translated",
             "value": "允許裝置控制與資料取用"
+          }
+        }
+      }
+    },
+    "Allow System & App Protection Override": {
+      "comment": "macOS 27.3+: button at the end of the red System Settings sheet, also our onboarding step's title; use the exact words macOS shows in your language",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umgehen der Schutzfunktionen für System und Apps erlauben"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir anular las protecciones del sistema y las apps"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir anular la protección del sistema y de las apps"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permettre d’ignorer les protections du système et des apps"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Consenti di ignorare le protezioni di sistema e app"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システムとアプリの保護の上書きを許可"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "‘시스템 및 앱 보호 기능 오버라이드’ 허용"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pozwól na obchodzenie ochrony systemowej i aplikacji"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Permitir Anulação da Proteção do Sistema e dos Apps"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Разрешить обход защиты системы и приложений"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistem ve Uygulama Korumasını Geçersiz Kılma’ya İzin Ver"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Дозволити обхід захисту системи та програм"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cho phép Ghi đè biện pháp bảo vệ hệ thống & ứng dụng"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允许系统与App保护覆盖"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "允許覆蓋系統與App防護"
           }
         }
       }
@@ -8863,6 +8958,101 @@
         }
       }
     },
+    "Choose Apps": {
+      "comment": "macOS 27.3+: the other button on the sheet that asks how much an app may control; use the exact words macOS shows in your language",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apps"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seleccionar apps"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elegir apps"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisir des apps"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli app"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "アプリを選択"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "앱 선택"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz aplikacje"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolher Apps"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выбор приложений"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Uygulama Seç"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Оберіть програми"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn ứng dụng"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选取App"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇App"
+          }
+        }
+      }
+    },
     "Choose Modifier": {
       "comment": "Menu item (shown while Option is held) opening a submenu to pick the modifier key held during a click for a middle click",
       "localizations": {
@@ -9147,6 +9337,107 @@
         }
       }
     },
+    "Choose “%@”, not the highlighted “%@”: with that one, no clicks reach WheelClick.": {
+      "comment": "Onboarding, macOS 27.3+, step 2. The arguments are the two buttons as macOS names them; the second is the highlighted default",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "Choose “%1$@”, not the highlighted “%2$@”: with that one, no clicks reach WheelClick."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wähle „%1$@“, nicht das hervorgehobene „%2$@“: Damit kommt kein Klick bei WheelClick an."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige «%1$@», no el botón resaltado «%2$@»: con ese, a WheelClick no le llega ningún clic."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Elige “%1$@”, no el botón resaltado “%2$@”: con ese, a WheelClick no le llega ningún clic."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Choisissez « %1$@ », pas le bouton en surbrillance « %2$@ » : avec lui, aucun clic ne parvient à WheelClick."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Scegli “%1$@”, non il pulsante evidenziato “%2$@”: con quello a WheelClick non arriva alcun clic."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "強調表示された「%2$@」ではなく「%1$@」を選びます。強調表示のほうでは、WheelClickにクリックが届きません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "강조 표시된 ‘%2$@’ 말고 ‘%1$@’를 선택하십시오. 강조된 버튼으로는 WheelClick에 클릭이 전달되지 않습니다."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wybierz „%1$@”, a nie wyróżniony przycisk „%2$@”: z nim do WheelClick nie dociera żadne kliknięcie."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Escolha “%1$@”, não o botão destacado “%2$@”: com ele, nenhum clique chega ao WheelClick."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Выберите «%1$@», а не выделенную кнопку «%2$@»: с ней до WheelClick не доходит ни один клик."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vurgulanan “%2$@” düğmesini değil, “%1$@” düğmesini seçin: vurgulananla WheelClick’e hiçbir tıklama ulaşmaz."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Виберіть «%1$@», а не виділену кнопку «%2$@»: з нею до WheelClick не доходить жодне клацання."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chọn “%1$@”, không phải nút được tô sáng “%2$@”: với nút đó, không cú bấm nào đến được WheelClick."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "选择“%1$@”，不要选高亮显示的“%2$@”：选了它，WheelClick 收不到任何点按。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選擇「%1$@」，不要選醒目顯示的「%2$@」：選了它，WheelClick 收不到任何點按。"
+          }
+        }
+      }
+    },
     "Clashes with another app or setting": {
       "comment": "Quick answer in the rating window after one or two stars: another app or a macOS setting fights over the gesture",
       "localizations": {
@@ -9238,6 +9529,101 @@
           "stringUnit": {
             "state": "translated",
             "value": "和其他 App 或設定衝突"
+          }
+        }
+      }
+    },
+    "Click + and pick WheelClick under “%@”; if + opens a file window instead, pick it in Applications.": {
+      "comment": "Onboarding, macOS 27.3+, step 1. The argument is the heading in the list's + menu, as macOS names it. When the app isn't under that heading, + opens a file window instead; “Applications” is the folder as Finder names it in your language",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klicke auf + und wähle WheelClick unter „%@“; öffnet + stattdessen ein Dateifenster, wähle es unter „Programme“."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en + y elige WheelClick en «%@»; si + abre una ventana de archivos, elígelo en «Aplicaciones»."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Haz clic en + y elige WheelClick en “%@”; si + abre una ventana de archivos, elígelo en “Aplicaciones”."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cliquez sur + et choisissez WheelClick sous « %@ » ; si + ouvre une fenêtre de fichiers, choisissez-le dans « Applications »."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Fai clic su + e scegli WheelClick sotto “%@”; se + apre invece una finestra di file, sceglilo in “Applicazioni”."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "＋をクリックし、「%@」の下にあるWheelClickを選びます。ファイルのウインドウが開いた場合は、「アプリケーション」から選びます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+를 클릭하고 ‘%@’ 아래에서 WheelClick을 선택하십시오. 대신 파일 윈도우가 열리면 ‘응용 프로그램’에서 선택하십시오."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kliknij + i wybierz WheelClick w sekcji „%@”; jeśli + otworzy okno plików, wybierz go w folderze „Aplikacje”."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Clique em + e escolha o WheelClick em “%@”; se + abrir uma janela de arquivos, escolha-o em “Aplicativos”."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Нажмите + и выберите WheelClick в разделе «%@»; если вместо этого откроется окно с файлами, выберите его в папке «Программы»."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "+ düğmesini tıklayın ve “%@” altında WheelClick’i seçin; + bunun yerine bir dosya penceresi açarsa onu “Uygulamalar” içinde seçin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Натисніть + і виберіть WheelClick у розділі «%@»; якщо натомість відкриється вікно з файлами, виберіть його в папці «Програми»."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bấm + và chọn WheelClick trong mục “%@”; nếu + mở cửa sổ tệp, hãy chọn nó trong “Ứng dụng”."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "点按 +，然后在“%@”下选择 WheelClick；如果 + 打开的是文件窗口，请在“应用程序”中选择它。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "按一下 +，然後在「%@」下選擇 WheelClick；如果 + 打開的是檔案視窗，請在「應用程式」中選擇它。"
           }
         }
       }
@@ -12567,7 +12953,7 @@
       }
     },
     "Device Control and Data Access": {
-      "comment": "Name of the macOS 27+ list in System Settings › Privacy & Security that grants this kind of access; use the exact name macOS shows in your language",
+      "comment": "Name of the macOS 27.0–27.2 list in System Settings › Privacy & Security that grants this kind of access; use the exact name macOS shows in your language",
       "localizations": {
         "de": {
           "stringUnit": {
@@ -24167,97 +24553,103 @@
         }
       }
     },
-    "On this version of macOS that happens when access was given with Choose Apps. In System Settings › Privacy & Security, give WheelClick access with Bypass System Protections instead, then quit and reopen WheelClick.": {
-      "comment": "Alert text, second paragraph, macOS 27.3 and later: how to fix WheelClick not receiving clicks. 'Choose Apps' and 'Bypass System Protections' are the macOS option names, use the exact names macOS shows in your language",
+    "On this version of macOS that happens when access was given with “%@”. In System Settings › Privacy & Security › %@, select WheelClick and click −. Then add it back with + and choose “%@”.": {
+      "comment": "Alert text, second paragraph, macOS 27.3 and later: how to fix WheelClick not receiving clicks. Arguments, in order: the 'Choose Apps' button, the list's name, the 'Override System Protections' button, all as macOS names them",
       "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "On this version of macOS that happens when access was given with “%1$@”. In System Settings › Privacy & Security › %2$@, select WheelClick and click −. Then add it back with + and choose “%3$@”."
+          }
+        },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "In dieser macOS-Version passiert das, wenn der Zugriff mit „Choose Apps“ erteilt wurde. Erteile WheelClick in Systemeinstellungen › Datenschutz & Sicherheit stattdessen Zugriff mit „Bypass System Protections“, beende WheelClick und öffne es erneut."
+            "value": "In dieser macOS-Version passiert das, wenn der Zugriff mit „%1$@“ erteilt wurde. Wähle in Systemeinstellungen › Datenschutz & Sicherheit › %2$@ WheelClick aus und klicke auf −. Füge es dann mit + wieder hinzu und wähle „%3$@“."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "En esta versión de macOS esto ocurre cuando el acceso se concedió con «Choose Apps». En Ajustes del Sistema › Privacidad y seguridad, concede el acceso a WheelClick con «Bypass System Protections» y luego cierra y vuelve a abrir WheelClick."
+            "value": "En esta versión de macOS esto ocurre cuando el acceso se concedió con «%1$@». En Ajustes del Sistema › Privacidad y seguridad › %2$@, selecciona WheelClick y haz clic en −. Luego vuelve a añadirlo con + y elige «%3$@»."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "En esta versión de macOS esto pasa cuando el acceso se otorgó con “Choose Apps”. En Configuración del Sistema › Privacidad y seguridad, otórgale el acceso a WheelClick con “Bypass System Protections” y luego cierra y vuelve a abrir WheelClick."
+            "value": "En esta versión de macOS esto pasa cuando el acceso se otorgó con “%1$@”. En Configuración del Sistema › Privacidad y seguridad › %2$@, selecciona WheelClick y haz clic en −. Luego vuelve a agregarlo con + y elige “%3$@”."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sur cette version de macOS, cela arrive quand l’accès a été accordé avec « Choose Apps ». Dans Réglages Système › Confidentialité et sécurité, accordez plutôt l’accès à WheelClick avec « Bypass System Protections », puis quittez et rouvrez WheelClick."
+            "value": "Sur cette version de macOS, cela arrive quand l’accès a été accordé avec « %1$@ ». Dans Réglages Système › Confidentialité et sécurité › %2$@, sélectionnez WheelClick et cliquez sur −. Ajoutez-le ensuite de nouveau avec + et choisissez « %3$@ »."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "In questa versione di macOS succede quando l’accesso è stato concesso con “Choose Apps”. In Impostazioni di Sistema › Privacy e sicurezza, concedi invece l’accesso a WheelClick con “Bypass System Protections”, poi chiudi e riapri WheelClick."
+            "value": "In questa versione di macOS succede quando l’accesso è stato concesso con “%1$@”. In Impostazioni di Sistema › Privacy e sicurezza › %2$@, seleziona WheelClick e fai clic su −. Poi aggiungilo di nuovo con + e scegli “%3$@”."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "このバージョンのmacOSでは、「Choose Apps」でアクセスを許可するとこうなります。「システム設定」›「プライバシーとセキュリティ」で、代わりに「Bypass System Protections」でWheelClickにアクセスを許可し、WheelClickを終了してから開き直してください。"
+            "value": "このバージョンのmacOSでは、「%1$@」でアクセスを許可するとこうなります。「システム設定」›「プライバシーとセキュリティ」›「%2$@」でWheelClickを選んで−をクリックします。次に＋で追加し直し、「%3$@」を選んでください。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "이 버전의 macOS에서는 ‘Choose Apps’로 접근을 허용하면 이렇게 됩니다. 시스템 설정 › 개인정보 보호 및 보안에서 대신 ‘Bypass System Protections’로 WheelClick에 접근을 허용한 다음, WheelClick을 종료했다가 다시 여세요."
+            "value": "이 버전의 macOS에서는 ‘%1$@’으로 접근을 허용하면 이렇게 됩니다. 시스템 설정 › 개인정보 보호 및 보안 › %2$@에서 WheelClick을 선택하고 −를 클릭하십시오. 그런 다음 +로 다시 추가하고 ‘%3$@’를 선택하십시오."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "W tej wersji macOS dzieje się tak, gdy dostęp przyznano opcją „Choose Apps”. W Ustawieniach systemowych › Prywatność i ochrona przyznaj WheelClick dostęp opcją „Bypass System Protections”, a potem zamknij i ponownie otwórz WheelClick."
+            "value": "W tej wersji macOS dzieje się tak, gdy dostęp przyznano opcją „%1$@”. W Ustawieniach systemowych › Prywatność i ochrona › %2$@ zaznacz WheelClick i kliknij −. Potem dodaj go ponownie przyciskiem + i wybierz „%3$@”."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Nesta versão do macOS isso acontece quando o acesso foi dado com “Choose Apps”. Em Ajustes do Sistema › Privacidade e Segurança, dê acesso ao WheelClick com “Bypass System Protections” e depois encerre e abra o WheelClick de novo."
+            "value": "Nesta versão do macOS isso acontece quando o acesso foi dado com “%1$@”. Em Ajustes do Sistema › Privacidade e Segurança › %2$@, selecione o WheelClick e clique em −. Depois adicione-o de novo com + e escolha “%3$@”."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "В этой версии macOS так бывает, если доступ выдан через «Choose Apps». В Системных настройках › Конфиденциальность и безопасность выдайте WheelClick доступ через «Bypass System Protections», затем закройте и снова откройте WheelClick."
+            "value": "В этой версии macOS так бывает, если доступ выдан через «%1$@». В Системных настройках › Конфиденциальность и безопасность › %2$@ выберите WheelClick и нажмите −. Затем добавьте его снова кнопкой + и выберите «%3$@»."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "macOS’in bu sürümünde bu, erişim “Choose Apps” ile verildiğinde olur. Sistem Ayarları › Gizlilik ve Güvenlik’te WheelClick’e bunun yerine “Bypass System Protections” ile erişim verin, sonra WheelClick’ten çıkıp yeniden açın."
+            "value": "macOS’in bu sürümünde bu, erişim “%1$@” ile verildiğinde olur. Sistem Ayarları › Gizlilik ve Güvenlik › %2$@ bölümünde WheelClick’i seçip − düğmesini tıklayın. Sonra + ile yeniden ekleyin ve “%3$@” düğmesini seçin."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "У цій версії macOS так буває, якщо доступ надано через «Choose Apps». У Системних параметрах › Приватність і безпека надайте WheelClick доступ через «Bypass System Protections», потім закрийте й знову відкрийте WheelClick."
+            "value": "У цій версії macOS так буває, якщо доступ надано через «%1$@». У Системних параметрах › Приватність і безпека › %2$@ виберіть WheelClick і натисніть −. Потім додайте його знову кнопкою + і виберіть «%3$@»."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Trên phiên bản macOS này, điều đó xảy ra khi quyền truy cập được cấp bằng “Choose Apps”. Trong Cài đặt hệ thống › Quyền riêng tư & Bảo mật, hãy cấp quyền cho WheelClick bằng “Bypass System Protections”, rồi thoát và mở lại WheelClick."
+            "value": "Trên phiên bản macOS này, điều đó xảy ra khi quyền truy cập được cấp bằng “%1$@”. Trong Cài đặt hệ thống › Quyền riêng tư & Bảo mật › %2$@, chọn WheelClick và bấm −. Sau đó thêm lại bằng + và chọn “%3$@”."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "在此版本的 macOS 中，用“Choose Apps”授予访问权限时就会这样。请在“系统设置”›“隐私与安全性”中改用“Bypass System Protections”授予 WheelClick 访问权限，然后退出并重新打开 WheelClick。"
+            "value": "在此版本的 macOS 中，用“%1$@”授予访问权限时就会这样。请在“系统设置”›“隐私与安全性”›“%2$@”中选中 WheelClick 并点按 −，然后用 + 重新添加，并选择“%3$@”。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "在此版本的 macOS 中，用「Choose Apps」授予取用權限時就會這樣。請在「系統設定」›「隱私權與安全性」中改用「Bypass System Protections」授予 WheelClick 取用權限，然後結束並重新打開 WheelClick。"
+            "value": "在此版本的 macOS 中，用「%1$@」授予取用權限時就會這樣。請在「系統設定」›「隱私權與安全性」›「%2$@」中選取 WheelClick 並按一下 −，然後用 + 重新加入，並選擇「%3$@」。"
           }
         }
       }
@@ -25208,6 +25600,101 @@
           "stringUnit": {
             "state": "translated",
             "value": "Option"
+          }
+        }
+      }
+    },
+    "Override System Protections": {
+      "comment": "macOS 27.3+: button on the sheet that asks how much an app may control; use the exact words macOS shows in your language",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schutzfunktionen des Systems umgehen"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anular protecciones del sistema"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anular protecciones del sistema"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignorer les protections système"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignora protezioni di sistema"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システム保護を上書き"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템 보호 기능 오버라이드"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obejście ochrony systemowej"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignorar Proteções do Sistema"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обойти защиту системы"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistem Korumalarını Geçersiz Kıl"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обхід системних захистів"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ghi đè biện pháp bảo vệ hệ thống"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覆盖系统保护"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覆蓋系統防護"
           }
         }
       }
@@ -26820,6 +27307,101 @@
           "stringUnit": {
             "state": "translated",
             "value": "結束它，你的手勢就交回 macOS 自己處理。\n\n執行的代價微乎其微：閒置時的耗電只有選單列時鐘的 1/20。實測，不是估算。"
+          }
+        }
+      }
+    },
+    "Recently Requested": {
+      "comment": "macOS 27.3+: heading in the + menu of the System & App Protection Override list, over apps that asked for access; use the exact words macOS shows in your language",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zuletzt angefordert"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solicitudes recientes"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solicitudes recientes"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Demande récente"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Richieste recenti"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近の要求"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "최근 요청"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ostatnie prośby"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Solicitações recentes"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Недавно запрошено"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Son İsteyenler"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Недавні запити"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đã yêu cầu gần đây"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近请求"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "最近要求"
           }
         }
       }
@@ -30720,6 +31302,101 @@
         }
       }
     },
+    "System & App Protection Override": {
+      "comment": "Name of the macOS 27.3+ list in System Settings › Privacy & Security that grants this kind of access; use the exact name macOS shows in your language",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Umgehen von Schutzfunktionen für System und Apps"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anulación de las protecciones del sistema y las apps"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anular protección del sistema y de las apps"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignorer les protections du système et des apps"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignora protezioni di sistema e app"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "システムとアプリの保護の上書き"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "시스템 및 앱 보호 기능 오버라이드"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Obejście ochrony systemowej i aplikacji"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ignorar Proteção do Sistema e dos Apps"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обход защиты системы и приложений"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sistem ve Uygulama Korumasını Geçersiz Kılma"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Обхід захисту системи та програм"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ghi đè biện pháp bảo vệ hệ thống & ứng dụng"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "系统与App保护覆盖"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "覆蓋系統與App防護"
+          }
+        }
+      }
+    },
     "System Mouse Gestures…": {
       "comment": "Menu item (shown while Option is held) in the Magic Mouse submenu that opens macOS Mouse settings",
       "localizations": {
@@ -32594,6 +33271,101 @@
           "stringUnit": {
             "state": "translated",
             "value": "該金鑰無法辨識。請檢查有沒有打錯，它以 WHEELCLICK 開頭。"
+          }
+        }
+      }
+    },
+    "That was “%@”, so no clicks reach WheelClick. Select it in the list, click −, then add it again from step 1.": {
+      "comment": "Onboarding permission step, macOS 27.3+: the user gave the narrow access, which doesn't work. The argument is the 'Choose Apps' button as macOS names it",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das war „%@“, so kommt kein Klick bei WheelClick an. Wähle WheelClick in der Liste aus, klicke auf − und füge es ab Schritt 1 erneut hinzu."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eso era «%@», así que a WheelClick no le llega ningún clic. Selecciónalo en la lista, haz clic en − y vuelve a añadirlo desde el paso 1."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eso era “%@”, así que a WheelClick no le llega ningún clic. Selecciónalo en la lista, haz clic en − y vuelve a agregarlo desde el paso 1."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’était « %@ » : aucun clic ne parvient à WheelClick. Sélectionnez-le dans la liste, cliquez sur −, puis ajoutez-le de nouveau à partir de l’étape 1."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quello era “%@”, quindi a WheelClick non arriva alcun clic. Selezionalo nell’elenco, fai clic su −, poi aggiungilo di nuovo dal passaggio 1."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "選ばれたのは「%@」なので、WheelClickにクリックが届きません。リストでWheelClickを選んで−をクリックし、手順1から追加し直してください。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "선택한 것이 ‘%@’이라 WheelClick에 클릭이 전달되지 않습니다. 목록에서 WheelClick을 선택하고 −를 클릭한 다음 1단계부터 다시 추가하십시오."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To było „%@”, więc do WheelClick nie dociera żadne kliknięcie. Zaznacz go na liście, kliknij −, a potem dodaj ponownie od kroku 1."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esse era “%@”, então nenhum clique chega ao WheelClick. Selecione-o na lista, clique em − e adicione-o de novo a partir do passo 1."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Это была кнопка «%@», поэтому клики не доходят до WheelClick. Выберите его в списке, нажмите − и добавьте заново, начиная с шага 1."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seçtiğiniz “%@” idi, bu yüzden WheelClick’e hiçbir tıklama ulaşmıyor. Listede WheelClick’i seçip − düğmesini tıklayın, sonra 1. adımdan başlayarak yeniden ekleyin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Це була кнопка «%@», тому клацання не доходять до WheelClick. Виберіть його у списку, натисніть − і додайте знову, починаючи з кроку 1."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đó là “%@”, nên không cú bấm nào đến được WheelClick. Chọn WheelClick trong danh sách, bấm −, rồi thêm lại từ bước 1."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "刚才选的是“%@”，所以 WheelClick 收不到任何点按。请在列表中选中它，点按 −，然后从第 1 步重新添加。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "剛才選的是「%@」，所以 WheelClick 收不到任何點按。請在列表中選取它，按一下 −，然後從第 1 步重新加入。"
           }
         }
       }
@@ -39694,6 +40466,101 @@
         }
       }
     },
+    "WheelClick watches trackpad touches and rewrites three-finger clicks into middle clicks. macOS gives that its widest permission and wants your explicit OK:": {
+      "comment": "Onboarding permission step explanation, macOS 27.3 and later; three numbered steps follow",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick beobachtet Trackpad-Berührungen und macht aus Klicks mit drei Fingern Mittelklicks. macOS verlangt dafür seine weitreichendste Berechtigung und will dein ausdrückliches OK:"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick observa los toques en el trackpad y reescribe los clics con tres dedos como clics centrales. macOS exige para eso su permiso más amplio y quiere tu aprobación explícita:"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick observa los toques en el trackpad y reescribe los clics con tres dedos como clics centrales. macOS exige para eso su permiso más amplio y quiere tu aprobación explícita:"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick observe les touchers du trackpad et transforme les clics à trois doigts en clics centraux. macOS exige pour cela son autorisation la plus large et veut votre accord explicite :"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick osserva i tocchi sul trackpad e riscrive i clic con tre dita in clic centrali. Per questo macOS richiede la sua autorizzazione più ampia e vuole il tuo OK esplicito:"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClickはトラックパッドのタッチを見て、3本指クリックを中クリックに書き換えます。macOSはそのために最も広い権限を必要とし、あなたの明示的なOKを求めます："
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick은 트랙패드 터치를 지켜보다가 세 손가락 클릭을 가운데 클릭으로 바꿔 씁니다. macOS는 여기에 가장 넓은 권한을 요구하며 사용자의 명시적인 허락을 받으려 합니다."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick obserwuje dotknięcia gładzika i zamienia kliknięcia trzema palcami w kliknięcia środkowym przyciskiem. macOS wymaga do tego swojego najszerszego uprawnienia i chce twojej wyraźnej zgody:"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O WheelClick observa os toques no trackpad e reescreve cliques com três dedos como cliques centrais. O macOS exige para isso a permissão mais ampla que tem e quer seu OK explícito:"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick следит за касаниями трекпада и превращает нажатия тремя пальцами в средние клики. macOS требует для этого самое широкое разрешение и хочет вашего явного согласия:"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick izleme dörtgeni dokunuşlarını izler ve üç parmakla tıklamaları orta tıklamaya çevirir. macOS bunun için en geniş iznini ister ve açık onayınızı bekler:"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick стежить за дотиками до трекпеда й переписує клацання трьома пальцями на середні. macOS вимагає для цього свого найширшого дозволу й хоче вашої явної згоди:"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick theo dõi các cú chạm trên bàn di chuột và viết lại bấm ba ngón thành bấm chuột giữa. macOS đòi hỏi quyền rộng nhất của nó cho việc này và cần bạn đồng ý rõ ràng:"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick 监视触控板触控，把三指点按改写为中键点按。macOS 为此要求授予它最广的权限，需要你明确同意："
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick 監看觸控式軌跡板的觸控，把三指按一下改寫成中鍵點按。macOS 為此要求授予它最廣的權限，需要你明確同意："
+          }
+        }
+      }
+    },
     "WheelClick works everywhere except your Ignore list.": {
       "comment": "Hover card of the 'Ignore <app>' menu item, explaining the current mode",
       "localizations": {
@@ -43592,97 +44459,97 @@
         }
       }
     },
-    "macOS then warns in red that it can’t protect your data from WheelClick: it says that of every app in this list. Choose Bypass System Protections there, since with Choose Apps WheelClick receives no clicks.": {
-      "comment": "Onboarding permission step, macOS 27.3 and later only: what the System Settings sheet will show and which option to pick. 'Bypass System Protections' and 'Choose Apps' are the macOS option names, use the exact names macOS shows in your language",
+    "macOS warns in red that it can’t protect your data from WheelClick; it says that about every app in this list. Click OK on each line, then “%@”.": {
+      "comment": "Onboarding, macOS 27.3+, step 3. The argument is the button that ends the red sheet, as macOS names it",
       "localizations": {
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "macOS warnt dann in Rot, dass es deine Daten nicht vor WheelClick schützen kann: Das sagt es über jede App in dieser Liste. Wähle dort „Bypass System Protections“, denn mit „Choose Apps“ empfängt WheelClick keine Klicks."
+            "value": "macOS warnt in Rot, dass es deine Daten nicht vor WheelClick schützen kann; das sagt es über jede App in dieser Liste. Klicke in jeder Zeile auf OK, dann auf „%@“."
           }
         },
         "es": {
           "stringUnit": {
             "state": "translated",
-            "value": "Después, macOS avisa en rojo de que no puede proteger tus datos frente a WheelClick: lo dice de todas las apps de esta lista. Elige ahí «Bypass System Protections», porque con «Choose Apps» WheelClick no recibe ningún clic."
+            "value": "macOS avisa en rojo de que no puede proteger tus datos frente a WheelClick; lo dice de todas las apps de esta lista. Haz clic en Aceptar en cada línea y luego en «%@»."
           }
         },
         "es-419": {
           "stringUnit": {
             "state": "translated",
-            "value": "Después, macOS avisa en rojo que no puede proteger tus datos de WheelClick: lo dice de todas las apps de esta lista. Elige ahí “Bypass System Protections”, porque con “Choose Apps” WheelClick no recibe ningún clic."
+            "value": "macOS avisa en rojo que no puede proteger tus datos de WheelClick; lo dice de todas las apps de esta lista. Haz clic en OK en cada línea y luego en “%@”."
           }
         },
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "macOS affiche ensuite en rouge qu’il ne peut pas protéger vos données contre WheelClick : il le dit de toutes les apps de cette liste. Choisissez-y « Bypass System Protections », car avec « Choose Apps » WheelClick ne reçoit aucun clic."
+            "value": "macOS avertit en rouge qu’il ne peut pas protéger vos données contre WheelClick ; il le dit de toutes les apps de cette liste. Cliquez sur OK à chaque ligne, puis sur « %@ »."
           }
         },
         "it": {
           "stringUnit": {
             "state": "translated",
-            "value": "macOS avvisa poi in rosso che non può proteggere i tuoi dati da WheelClick: lo dice di ogni app di questo elenco. Scegli lì “Bypass System Protections”, perché con “Choose Apps” WheelClick non riceve alcun clic."
+            "value": "macOS avvisa in rosso che non può proteggere i tuoi dati da WheelClick; lo dice di ogni app di questo elenco. Fai clic su OK in ogni riga, poi su “%@”."
           }
         },
         "ja": {
           "stringUnit": {
             "state": "translated",
-            "value": "その後macOSは、WheelClickからデータを保護できないと赤で警告します。このリストのどのアプリにも表示されるものです。そこで「Bypass System Protections」を選んでください。「Choose Apps」ではWheelClickにクリックが届きません。"
+            "value": "macOSが、WheelClickからデータを保護できないと赤で警告します。このリストのどのアプリにも表示されるものです。各行でOKをクリックし、最後に「%@」をクリックします。"
           }
         },
         "ko": {
           "stringUnit": {
             "state": "translated",
-            "value": "그러면 macOS가 WheelClick으로부터 데이터를 보호할 수 없다고 빨간색으로 경고합니다. 이 목록의 모든 앱에 표시되는 경고입니다. 거기서 ‘Bypass System Protections’를 선택하세요. ‘Choose Apps’로는 WheelClick이 클릭을 받지 못합니다."
+            "value": "macOS가 WheelClick으로부터 데이터를 보호할 수 없다고 빨간색으로 경고합니다. 이 목록의 모든 앱에 표시되는 경고입니다. 각 줄에서 확인을 클릭한 다음 “%@” 버튼을 클릭하십시오."
           }
         },
         "pl": {
           "stringUnit": {
             "state": "translated",
-            "value": "macOS ostrzega wtedy na czerwono, że nie może chronić Twoich danych przed WheelClick: mówi tak o każdej aplikacji z tej listy. Wybierz tam „Bypass System Protections”, bo przy „Choose Apps” WheelClick nie odbiera żadnych kliknięć."
+            "value": "macOS ostrzega na czerwono, że nie może chronić twoich danych przed WheelClick; mówi tak o każdej aplikacji z tej listy. Kliknij OK w każdym wierszu, a potem „%@”."
           }
         },
         "pt-BR": {
           "stringUnit": {
             "state": "translated",
-            "value": "Em seguida, o macOS avisa em vermelho que não pode proteger seus dados do WheelClick: ele diz isso de todo app desta lista. Escolha ali “Bypass System Protections”, porque com “Choose Apps” o WheelClick não recebe nenhum clique."
+            "value": "O macOS avisa em vermelho que não pode proteger seus dados do WheelClick; ele diz isso de todo app desta lista. Clique em OK em cada linha e depois em “%@”."
           }
         },
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Затем macOS красным предупредит, что не сможет защитить ваши данные от WheelClick: так она говорит о любом приложении из этого списка. Выберите там «Bypass System Protections»: с «Choose Apps» WheelClick не получает кликов."
+            "value": "macOS красным предупредит, что не сможет защитить ваши данные от WheelClick: так она говорит о любом приложении из этого списка. Нажмите OK в каждой строке, затем «%@»."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "macOS ardından verilerinizi WheelClick’ten koruyamayacağını kırmızıyla uyarır: bunu bu listedeki her uygulama için söyler. Orada “Bypass System Protections” seçeneğini seçin; “Choose Apps” ile WheelClick tıklama almaz."
+            "value": "macOS, verilerinizi WheelClick’ten koruyamayacağını kırmızıyla uyarır; bunu bu listedeki her uygulama için söyler. Her satırda Tamam’ı, sonra “%@” düğmesini tıklayın."
           }
         },
         "uk": {
           "stringUnit": {
             "state": "translated",
-            "value": "Потім macOS червоним попередить, що не зможе захистити ваші дані від WheelClick: так вона каже про будь-яку програму з цього списку. Виберіть там «Bypass System Protections», бо з «Choose Apps» WheelClick не отримує клацань."
+            "value": "macOS червоним попередить, що не зможе захистити ваші дані від WheelClick: так вона каже про будь-яку програму з цього списку. Натисніть OK у кожному рядку, а потім «%@»."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sau đó macOS cảnh báo bằng chữ đỏ rằng nó không thể bảo vệ dữ liệu của bạn khỏi WheelClick: nó nói vậy với mọi ứng dụng trong danh sách này. Hãy chọn “Bypass System Protections” ở đó, vì với “Choose Apps” WheelClick không nhận được cú bấm nào."
+            "value": "macOS cảnh báo bằng chữ đỏ rằng nó không thể bảo vệ dữ liệu của bạn khỏi WheelClick; nó nói vậy với mọi ứng dụng trong danh sách này. Bấm OK ở từng dòng, rồi bấm “%@”."
           }
         },
         "zh-Hans": {
           "stringUnit": {
             "state": "translated",
-            "value": "随后 macOS 会以红字警告无法保护你的数据免受 WheelClick 访问：这个列表中的每个 App 都会显示这句话。请在那里选择“Bypass System Protections”，因为选择“Choose Apps”时 WheelClick 收不到任何点按。"
+            "value": "macOS 会以红字警告无法保护你的数据免受 WheelClick 访问；这个列表中的每个 App 都会显示这句话。在每一行点按“好”，然后点按“%@”。"
           }
         },
         "zh-Hant": {
           "stringUnit": {
             "state": "translated",
-            "value": "接著 macOS 會以紅字警告無法保護你的資料免受 WheelClick 取用：這個列表中的每個 App 都會顯示這句話。請在那裡選擇「Bypass System Protections」，因為選擇「Choose Apps」時 WheelClick 收不到任何點按。"
+            "value": "macOS 會以紅字警告無法保護你的資料免受 WheelClick 取用；這個列表中的每個 App 都會顯示這句話。在每一行按一下「好」，然後按一下「%@」。"
           }
         }
       }

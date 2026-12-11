@@ -37136,6 +37136,101 @@
         }
       }
     },
+    "Turn It Back On…": {
+      "comment": "Alert button: opens WheelClick's guide to giving the permission again",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wieder einschalten…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver a activarlo…"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Volver a activarlo…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Le réactiver…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Riattivalo…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "もう一度オンにする…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "다시 켜기…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Włącz ponownie…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ativar Novamente…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Включить снова…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yeniden Aç…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Увімкнути знову…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bật lại…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新打开…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "重新開啟…"
+          }
+        }
+      }
+    },
     "Turn On Launch at Login": {
       "localizations": {
         "de": {
@@ -37320,6 +37415,101 @@
           "stringUnit": {
             "state": "translated",
             "value": "開啟三指按住"
+          }
+        }
+      }
+    },
+    "Turn On WheelClick…": {
+      "comment": "Menu item shown while WheelClick lacks its macOS permission; opens the guide to giving it",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick einschalten…"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activar WheelClick…"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activar WheelClick…"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Activer WheelClick…"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Attiva WheelClick…"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClickをオンにする…"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick 켜기…"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Włącz WheelClick…"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ativar o WheelClick…"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Включить WheelClick…"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick’i Aç…"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Увімкнути WheelClick…"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bật WheelClick…"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "打开 WheelClick…"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "開啟 WheelClick…"
           }
         }
       }
@@ -39976,6 +40166,101 @@
           "stringUnit": {
             "state": "translated",
             "value": "WheelClick 剛剛開啟了「登入時打開」，Mac 一啟動，中鍵手勢就已就緒，不必重新打開。它不會礙事：沒有 Dock 圖像，只在選單列裡。"
+          }
+        }
+      }
+    },
+    "WheelClick lost its permission": {
+      "comment": "Alert title, macOS 27.3 and later: WheelClick launched without the permission it had before",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick hat seine Berechtigung verloren"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick ha perdido su permiso"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick perdió su permiso"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick a perdu son autorisation"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick ha perso il suo permesso"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClickの許可が取り消されました"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick의 권한이 사라졌습니다"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick stracił uprawnienie"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O WheelClick perdeu a permissão"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick лишился разрешения"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick iznini kaybetti"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick утратив дозвіл"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick đã mất quyền"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick 失去了权限"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick 失去了權限"
           }
         }
       }
@@ -44265,6 +44550,196 @@
           "stringUnit": {
             "state": "translated",
             "value": "macOS 的縮放由三指點兩下觸發，我們的三指點一下會在每次縮放中途誤發一次中鍵點按。\n\n•  現在改由四指點一下來中鍵點按\n•  三指按一下不受影響，按壓不屬於縮放手勢。中鍵拖移和三指滑動也一樣\n•  想讓點一下維持三指，可把縮放的觸發方式改為變更鍵搭配捲動，或鍵盤快速鍵：放大鏡照常運作，也不再佔用點一下\n\n稍後再決定也沒問題：那項設定一改，點一下就會自動改回三指。"
+          }
+        }
+      }
+    },
+    "macOS no longer lets WheelClick see your clicks, so most of its gestures don’t work. macOS sometimes takes the permission away during an update.": {
+      "comment": "Alert text: why gestures stopped working after WheelClick lost its permission",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS lässt WheelClick deine Klicks nicht mehr sehen, daher funktionieren die meisten Gesten nicht. macOS entzieht die Berechtigung manchmal bei einem Update."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS ya no deja que WheelClick vea tus clics, así que la mayoría de sus gestos no funcionan. A veces macOS retira el permiso durante una actualización."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS ya no deja que WheelClick vea tus clics, así que la mayoría de sus gestos no funcionan. A veces macOS quita el permiso durante una actualización."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS ne laisse plus WheelClick voir vos clics : la plupart de ses gestes ne fonctionnent donc pas. macOS retire parfois l’autorisation lors d’une mise à jour."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS non permette più a WheelClick di vedere i tuoi clic, quindi la maggior parte dei gesti non funziona. A volte macOS revoca il permesso durante un aggiornamento."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOSがWheelClickにクリックを渡さなくなったため、ほとんどのジェスチャが動作しません。macOSはアップデートの際にこの許可を取り消すことがあります。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS가 더 이상 WheelClick에 클릭을 전달하지 않아 대부분의 제스처가 작동하지 않습니다. macOS는 업데이트 중에 이 권한을 해제하기도 합니다."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS nie pozwala już WheelClick widzieć Twoich kliknięć, więc większość gestów nie działa. macOS czasem odbiera to uprawnienie podczas uaktualnienia."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O macOS não deixa mais o WheelClick ver seus cliques, então a maioria dos gestos não funciona. Às vezes o macOS retira a permissão durante uma atualização."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS больше не передаёт WheelClick ваши клики, поэтому большинство жестов не работает. macOS иногда отзывает разрешение при обновлении."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS artık WheelClick’in tıklamalarınızı görmesine izin vermiyor, bu yüzden hareketlerin çoğu çalışmıyor. macOS bazen bir güncelleme sırasında izni geri alır."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS більше не передає WheelClick ваші клацання, тож більшість жестів не працює. macOS іноді відкликає дозвіл під час оновлення."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS không còn cho WheelClick thấy các cú bấm của bạn, nên phần lớn cử chỉ không hoạt động. Đôi khi macOS thu hồi quyền này trong lúc cập nhật."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 不再让 WheelClick 收到你的点按，因此大多数手势都无法使用。macOS 有时会在更新时收回这项权限。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 不再讓 WheelClick 收到你的點按，因此大多數手勢都無法使用。macOS 有時會在更新時收回這項權限。"
+          }
+        }
+      }
+    },
+    "macOS now shows a blue mark in the menu bar while WheelClick runs. It marks apps with this access; nothing is wrong.": {
+      "comment": "Onboarding permission step, macOS 27.3+, under 'Access granted': explains the blue indicator macOS shows in the menu bar while an app with this permission runs",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS zeigt jetzt eine blaue Markierung in der Menüleiste, solange WheelClick läuft. Sie kennzeichnet Apps mit diesem Zugriff; alles in Ordnung."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora macOS muestra una marca azul en la barra de menús mientras WheelClick está abierto. Señala las apps con este acceso; no pasa nada."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ahora macOS muestra una marca azul en la barra de menús mientras WheelClick está abierto. Señala las apps con este acceso; no pasa nada."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS affiche désormais une marque bleue dans la barre des menus tant que WheelClick est ouvert. Elle signale les apps qui ont cet accès ; tout va bien."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ora macOS mostra un segno blu nella barra dei menu mentre WheelClick è aperto. Indica le app con questo accesso; è tutto normale."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClickの実行中、macOSはメニューバーに青いマークを表示するようになりました。このアクセス権を持つアプリの印で、問題はありません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "이제 macOS는 WheelClick이 실행되는 동안 메뉴 막대에 파란색 표시를 보여 줍니다. 이 접근 권한이 있는 앱을 나타내는 것이며, 문제가 아닙니다."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS pokazuje teraz niebieski znacznik na pasku menu, gdy WheelClick działa. Oznacza on aplikacje z tym dostępem; wszystko jest w porządku."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Agora o macOS mostra uma marca azul na barra de menus enquanto o WheelClick está aberto. Ela indica apps com esse acesso; está tudo certo."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Теперь macOS показывает синюю отметку в строке меню, пока WheelClick запущен. Так она помечает приложения с этим доступом; всё в порядке."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS artık WheelClick çalışırken menü çubuğunda mavi bir işaret gösteriyor. Bu erişime sahip uygulamaları belirtir; bir sorun yok."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Тепер macOS показує синю позначку в смузі меню, поки WheelClick запущено. Так вона позначає програми з цим доступом; усе гаразд."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Giờ đây macOS hiển thị một dấu màu xanh trên thanh menu khi WheelClick đang chạy. Dấu này đánh dấu các ứng dụng có quyền truy cập này; không có gì sai cả."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "现在，WheelClick 运行时 macOS 会在菜单栏中显示一个蓝色标记。它标示拥有此访问权限的 App，并非出错。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "現在，WheelClick 執行時 macOS 會在選單列中顯示一個藍色標記。它標示擁有此取用權限的 App，並非出錯。"
           }
         }
       }

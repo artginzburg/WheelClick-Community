@@ -41422,6 +41422,101 @@
         }
       }
     },
+    "Why does macOS warn about this?": {
+      "comment": "Onboarding permission step, macOS 27.3+: link to a wheelclick.app page explaining the red System & App Protection Override warning",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Warum warnt macOS davor?"
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Por qué macOS advierte de esto?"
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "¿Por qué macOS advierte sobre esto?"
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pourquoi macOS affiche-t-il cet avertissement ?"
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Perché macOS mostra questo avviso?"
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOSがこの警告を表示する理由"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS가 이 경고를 표시하는 이유"
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dlaczego macOS o tym ostrzega?"
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Por que o macOS mostra este aviso?"
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Почему macOS об этом предупреждает?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS bu konuda neden uyarıyor?"
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Чому macOS про це попереджає?"
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vì sao macOS cảnh báo điều này?"
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 为什么会显示这个警告？"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "macOS 為什麼會顯示這個警告？"
+          }
+        }
+      }
+    },
     "Why mice have wheels: an exposé": {
       "comment": "Onboarding playground: title of a pretend article link the user can middle-click (a playful headline)",
       "localizations": {

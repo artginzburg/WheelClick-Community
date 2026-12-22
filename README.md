@@ -79,6 +79,8 @@ When a piece of WheelClick turns out to be useful beyond WheelClick, it gets ext
 
 **Broken** — [open an issue](https://github.com/artginzburg/WheelClick-Community/issues/new). Please say which macOS version and which Mac; trackpad behavior differs more between models than it has any right to. If the app crashed, or misbehaves in a way that is hard to describe, the two attachments below turn a report into something fixable.
 
+<a id="crash-reports"></a>
+
 <details>
 <summary><b>If the app crashed</b> — attach the crash reports</summary>
 
@@ -94,10 +96,12 @@ Each report is plain text naming the exact line the app died on, which is usuall
 
 </details>
 
+<a id="log"></a>
+
 <details>
 <summary><b>If it misbehaves without crashing</b> — attach a log</summary>
 
-The app's own log is never written to disk, so it has to be captured live. Paste this whole block into Terminal at once: it starts recording, gives you a minute to reproduce the problem, then stops and opens Finder with the file selected.
+macOS keeps only the app's lines about problems; its lines about taps and clicks have to be captured live. Paste this whole block into Terminal at once: it starts recording, gives you a minute to reproduce the problem, then stops and opens Finder with the file selected.
 
 ```sh
 /usr/bin/log stream --level debug --predicate 'subsystem BEGINSWITH "art.ginzburg.WheelClick"' > ~/Desktop/wheelclick-log.txt &

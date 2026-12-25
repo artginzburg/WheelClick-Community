@@ -11053,6 +11053,196 @@
         }
       }
     },
+    "Confirm with your Mac’s password, and that’s it.": {
+      "comment": "Card beside System Settings, macOS 27.3+: the last thing macOS asks for is the password",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestätige mit dem Passwort deines Mac, und das war’s."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirma con la contraseña de tu Mac y listo."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirma con la contraseña de tu Mac y listo."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmez avec le mot de passe de votre Mac, et c’est tout."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conferma con la password del Mac, e hai finito."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Macのパスワードで確認すれば完了です。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac 암호로 확인하면 끝입니다."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potwierdź hasłem do Maca i gotowe."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirme com a senha do seu Mac e pronto."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подтвердите паролем от Mac — и всё."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mac’inizin parolasıyla onaylayın, hepsi bu."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підтвердьте паролем від Mac — і все."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xác nhận bằng mật khẩu máy Mac của bạn là xong."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用 Mac 的密码确认，就完成了。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用 Mac 的密碼確認，就完成了。"
+          }
+        }
+      }
+    },
+    "Confirm with your password, and macOS takes WheelClick off the list. Then click + again.": {
+      "comment": "Card beside System Settings, macOS 27.3+: the user closed the list of picked apps with nothing in it, and macOS asks for the password to remove WheelClick from the permission list. Next they add it again, the right way",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestätige mit deinem Passwort, dann entfernt macOS WheelClick aus der Liste. Klicke danach noch einmal auf +."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirma con tu contraseña y macOS quitará WheelClick de la lista. Después vuelve a hacer clic en +."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirma con tu contraseña y macOS quitará WheelClick de la lista. Después vuelve a hacer clic en +."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirmez avec votre mot de passe : macOS retire WheelClick de la liste. Cliquez ensuite de nouveau sur +."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Conferma con la password e macOS toglierà WheelClick dall’elenco. Poi fai di nuovo clic su +."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "パスワードで確認すると、macOSがWheelClickをリストから外します。その後、もう一度＋をクリックします。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "암호로 확인하면 macOS가 목록에서 WheelClick을 제거합니다. 그런 다음 +를 다시 클릭하세요."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Potwierdź hasłem, a macOS usunie WheelClick z listy. Potem kliknij + jeszcze raz."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Confirme com a sua senha, e o macOS tira o WheelClick da lista. Depois clique em + de novo."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Подтвердите паролем, и macOS уберёт WheelClick из списка. Потом снова нажмите +."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Parolanızla onaylayın; macOS, WheelClick’i listeden çıkarır. Ardından yeniden + düğmesini tıklayın."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Підтвердьте паролем, і macOS прибере WheelClick зі списку. Потім знову натисніть +."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Xác nhận bằng mật khẩu, macOS sẽ gỡ WheelClick khỏi danh sách. Sau đó bấm lại vào +."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用密码确认后，macOS 会将 WheelClick 移出列表。然后再次点按 +。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "用密碼確認後，macOS 會將 WheelClick 移出列表。然後再按一次 +。"
+          }
+        }
+      }
+    },
     "Conflicts with macOS “Look up & data detectors” (Tap with Three Fingers) in Trackpad settings: both answer the same tap. Turn off one.": {
       "comment": "Warning on the Three-Finger Tap hover card. Quote the macOS Trackpad settings names exactly as macOS shows them in your language",
       "localizations": {
@@ -35172,6 +35362,107 @@
         }
       }
     },
+    "This is “%@”, where no clicks reach WheelClick. Close it without picking an app, click + again and choose “%@”.": {
+      "comment": "Card beside System Settings, macOS 27.3+: the user took the wrong turn and the list of picked apps is open. The arguments are the two buttons as macOS names them",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das ist „%1$@“: Damit kommt kein Klick bei WheelClick an. Schließe das Fenster, ohne eine App auszuwählen, klicke noch einmal auf + und wähle „%2$@“."
+          }
+        },
+        "en": {
+          "stringUnit": {
+            "state": "new",
+            "value": "This is “%1$@”, where no clicks reach WheelClick. Close it without picking an app, click + again and choose “%2$@”."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esto es «%1$@», donde ningún clic llega a WheelClick. Ciérralo sin elegir ninguna app, vuelve a hacer clic en + y elige «%2$@»."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Esto es “%1$@”, donde ningún clic llega a WheelClick. Ciérralo sin elegir ninguna app, vuelve a hacer clic en + y elige “%2$@”."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "C’est « %1$@ » : aucun clic n’y parvient à WheelClick. Fermez sans choisir d’app, cliquez de nouveau sur + et choisissez « %2$@ »."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Questo è “%1$@”: così nessun clic arriva a WheelClick. Chiudi senza scegliere un’app, fai di nuovo clic su + e scegli “%2$@”."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "これは「%1$@」です。ここではWheelClickにクリックが届きません。アプリを選ばずに閉じ、もう一度＋をクリックして「%2$@」を選びます。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "여기는 ‘%1$@’입니다. 이렇게 하면 WheelClick에 클릭이 전달되지 않습니다. 앱을 고르지 말고 닫은 다음 +를 다시 클릭하고 ‘%2$@’을(를) 선택하세요."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "To jest „%1$@”: tak do WheelClick nie dociera żadne kliknięcie. Zamknij to okno bez wybierania aplikacji, kliknij + jeszcze raz i wybierz „%2$@”."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Este é o “%1$@”, em que nenhum clique chega ao WheelClick. Feche sem escolher um app, clique em + de novo e escolha “%2$@”."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Это «%1$@»: так до WheelClick не доходит ни один клик. Закройте окно, не выбирая приложение, снова нажмите + и выберите «%2$@»."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bu, “%1$@”: burada WheelClick’e hiçbir tıklama ulaşmaz. Uygulama seçmeden kapatın, yeniden + düğmesini tıklayın ve “%2$@” seçeneğini seçin."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Це «%1$@»: так до WheelClick не доходить жоден клік. Закрийте вікно, не вибираючи програму, знову натисніть + і виберіть «%2$@»."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Đây là “%1$@”, nơi không có cú bấm nào đến được WheelClick. Hãy đóng lại mà không chọn ứng dụng, bấm lại vào + rồi chọn “%2$@”."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "这是“%1$@”，这样点击不会到达 WheelClick。不要选取 App，直接关闭，再次点按 +，然后选择“%2$@”。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "這是「%1$@」，這樣點按不會傳到 WheelClick。不要選擇 App，直接關閉，再按一次 +，然後選擇「%2$@」。"
+          }
+        }
+      }
+    },
     "This key is already active on its maximum number of Macs. Deactivate one in the customer portal, then click the activation link again.": {
       "comment": "Purchase window error after an activation link failed: the license key has no free activation slots left",
       "localizations": {
@@ -39787,6 +40078,101 @@
           "stringUnit": {
             "state": "translated",
             "value": "WheelClick 收不到你的點按"
+          }
+        }
+      }
+    },
+    "WheelClick doesn’t record what you type, look at what’s on your screen or open your documents.": {
+      "comment": "Onboarding permission step, macOS 27.3+, under the numbered steps: what the app does not do with the wide permission",
+      "localizations": {
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick zeichnet nicht auf, was du tippst, sieht sich deinen Bildschirminhalt nicht an und öffnet deine Dokumente nicht."
+          }
+        },
+        "es": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick no registra lo que escribes, no mira lo que hay en tu pantalla ni abre tus documentos."
+          }
+        },
+        "es-419": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick no registra lo que escribes, no mira lo que hay en tu pantalla ni abre tus documentos."
+          }
+        },
+        "fr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick n’enregistre pas ce que vous tapez, ne regarde pas ce qui est à l’écran et n’ouvre pas vos documents."
+          }
+        },
+        "it": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick non registra ciò che scrivi, non guarda cosa c’è sullo schermo e non apre i tuoi documenti."
+          }
+        },
+        "ja": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClickは、入力した内容を記録したり、画面の内容を見たり、書類を開いたりしません。"
+          }
+        },
+        "ko": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick은 입력한 내용을 기록하거나, 화면의 내용을 보거나, 문서를 열지 않습니다."
+          }
+        },
+        "pl": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick nie zapisuje tego, co piszesz, nie podgląda ekranu i nie otwiera Twoich dokumentów."
+          }
+        },
+        "pt-BR": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "O WheelClick não registra o que você digita, não olha o que está na tela nem abre seus documentos."
+          }
+        },
+        "ru": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick не записывает, что вы печатаете, не смотрит, что у вас на экране, и не открывает ваши документы."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick yazdıklarınızı kaydetmez, ekranınızda ne olduğuna bakmaz ve belgelerinizi açmaz."
+          }
+        },
+        "uk": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick не записує, що ви друкуєте, не дивиться, що у вас на екрані, і не відкриває ваші документи."
+          }
+        },
+        "vi": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick không ghi lại những gì bạn gõ, không xem nội dung trên màn hình và không mở tài liệu của bạn."
+          }
+        },
+        "zh-Hans": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick 不会记录你输入的内容，不会查看屏幕上的内容，也不会打开你的文稿。"
+          }
+        },
+        "zh-Hant": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "WheelClick 不會記錄你輸入的內容，不會查看螢幕上的內容，也不會打開你的文件。"
           }
         }
       }
